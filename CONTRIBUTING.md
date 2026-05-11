@@ -20,12 +20,12 @@ This project follows [GitHub's standard forking model](https://guides.github.com
 
 - Start an issue [here](https://github.com/learnhouse/learnhouse/issues) to report the bug.
 - Please include a detailed description of the bug and how it can be reproduced.
-- Someone from the team will review the issue and will give you a go ahead.
+- Someone from the team will review the issue and will give you the go-ahead.
 
 ### Submitting a feature / idea
 
 - Start a Discussion [here](https://github.com/learnhouse/learnhouse/discussions/categories/ideas) to propose your idea and how it should be implemented.
-- Someone from the team will review your idea and will give you a go ahead.
+- Someone from the team will review your idea and will give you the go-ahead.
 - Start an issue & link the discussion to it.
 - Clone your fork locally
 - Create a new branch and make your commits
