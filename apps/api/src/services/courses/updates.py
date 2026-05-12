@@ -23,7 +23,7 @@ async def create_update(
     db_session: Session,
 ) -> CourseUpdateRead:
 
-    # CHekc if org exists
+    # Check if org exists
     statement_org = select(Organization).where(Organization.id == update_object.org_id)
     org = db_session.exec(statement_org).first()
 
